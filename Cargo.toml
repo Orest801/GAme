@@ -1,0 +1,15 @@
+[package]
+name = "deepsub"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+wgpu = "0.19"
+winit = "0.29"
+glam = "0.27"
+bytemuck = { version = "1", features = ["derive"] }
+pollster = "0.3"
+rodio = "0.19"
+
+[profile.dev]
+opt-level = 2
